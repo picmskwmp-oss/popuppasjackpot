@@ -2,7 +2,7 @@
 
     (function () {
       const IMG = [
-        "https://www.image2url.com/r2/default/files/1787833813616-15cef6ac-ea36-4f3d-a53b-3fa87bf28fc2.jpg",
+        "http://plcl.me/images/CCg2m.png",
       ];
 
       const DELAY_KEY = "popup_delay_1h";
